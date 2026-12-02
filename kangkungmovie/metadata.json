@@ -1,0 +1,6 @@
+{
+  "name": "kangkungmovie",
+  "description": "Website streaming film kangkungmovie dengan katalog frosted glass, filter genre real-time, daftar Watchlist, dan halaman detail sinematik dengan pemutar embed vk.ru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

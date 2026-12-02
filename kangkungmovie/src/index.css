@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro", system-ui, sans-serif;
+  --font-sans: "SF Pro Text", "SF Pro Display", -apple-system, BlinkMacSystemFont, "SF Pro", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #1c3144;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal genre strip on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle analog cinema grain overlay */
+.cinema-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+/* Authentic Liquid Glass — blown crystal optical bezel & fluid refraction */
+.liquid-glass-pill {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(204, 234, 252, 0.1) 46%,
+    rgba(14, 30, 46, 0.34) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  box-shadow:
+    0 18px 44px rgba(6, 20, 34, 0.38),
+    0 2px 8px rgba(6, 20, 34, 0.22),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.7),
+    inset 0 -1.5px 2px rgba(176, 232, 255, 0.36);
+  backdrop-filter: blur(26px) saturate(185%) brightness(1.06);
+  -webkit-backdrop-filter: blur(26px) saturate(185%) brightness(1.06);
+}
+
+.liquid-glass-active-pill {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.36) 0%,
+    rgba(220, 242, 255, 0.18) 55%,
+    rgba(255, 255, 255, 0.24) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.56);
+  box-shadow:
+    0 6px 18px rgba(6, 20, 34, 0.24),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.82),
+    inset 0 -1px 1.5px rgba(186, 236, 255, 0.45);
+}
+
+.liquid-glass-button {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(200, 232, 250, 0.1) 55%,
+    rgba(16, 36, 54, 0.24) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  box-shadow:
+    0 10px 24px rgba(6, 20, 34, 0.26),
+    inset 0 1.25px 1px rgba(255, 255, 255, 0.65),
+    inset 0 -1px 1.5px rgba(170, 228, 252, 0.3);
+  backdrop-filter: blur(20px) saturate(175%) brightness(1.04);
+  -webkit-backdrop-filter: blur(20px) saturate(175%) brightness(1.04);
+}
+
+.liquid-glass-surface {
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.17) 0%,
+    rgba(196, 228, 248, 0.08) 52%,
+    rgba(14, 30, 46, 0.26) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  box-shadow:
+    0 18px 48px rgba(6, 20, 34, 0.28),
+    inset 0 1.25px 1px rgba(255, 255, 255, 0.56),
+    inset 0 -1px 1.5px rgba(168, 224, 248, 0.24);
+  backdrop-filter: blur(24px) saturate(170%);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
